@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "learning-apps-92297-1663e"
+  },
+  "targets": {
+    "learning-apps-92297-1663e": {
+      "hosting": {
+        "smart-quiz-sujan-2026": [
+          "smart-quiz-sujan-2026"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
