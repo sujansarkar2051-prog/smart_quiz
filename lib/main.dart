@@ -220,7 +220,6 @@ class PortalDashboardScreen extends StatefulWidget {
 class _PortalDashboardScreenState extends State<PortalDashboardScreen> {
   static const _navItems = <_PortalNavItem>[
     _PortalNavItem('হোম', Icons.home_outlined),
-    _PortalNavItem('আমার বিষয়', Icons.menu_book_outlined),
     _PortalNavItem('রুটিন', Icons.calendar_month_outlined),
     _PortalNavItem('স্মার্ট সার্চ', Icons.search),
     _PortalNavItem('প্যাকেজ', Icons.workspace_premium_outlined),
@@ -265,18 +264,11 @@ class _PortalDashboardScreenState extends State<PortalDashboardScreen> {
     if (index == 1) {
       Navigator.push<void>(
         rootContext,
-        MaterialPageRoute<void>(builder: (_) => const SubjectScreen()),
-      );
-      return;
-    }
-    if (index == 2) {
-      Navigator.push<void>(
-        rootContext,
         MaterialPageRoute<void>(builder: (_) => const FirestoreRoutineScreen()),
       );
       return;
     }
-    if (index == 3) {
+    if (index == 2) {
       Navigator.push<void>(
         rootContext,
         MaterialPageRoute<void>(
@@ -299,7 +291,7 @@ class _PortalDashboardScreenState extends State<PortalDashboardScreen> {
       );
       return;
     }
-    if (index == 4) {
+    if (index == 3) {
       Navigator.push<void>(
         rootContext,
         MaterialPageRoute<void>(builder: (_) => const PackageScreen()),
