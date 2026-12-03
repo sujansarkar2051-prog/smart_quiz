@@ -238,7 +238,6 @@ class _PortalDashboardScreenState extends State<PortalDashboardScreen> {
   static const _examItems = <_PortalStudyItem>[
     _PortalStudyItem('প্রশ্ন ব্যাংক', Icons.quiz_outlined),
     _PortalStudyItem('জব সলিউশন', Icons.work_outline),
-    _PortalStudyItem('বিষয়', Icons.menu_book_outlined),
     _PortalStudyItem('নিজেই প্রশ্ন তৈরি করুন', Icons.assignment_add),
     _PortalStudyItem('শিক্ষক নিবন্ধন', Icons.school_outlined),
     _PortalStudyItem('ব্যাংক প্রিপারেশন', Icons.account_balance_outlined),
